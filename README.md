@@ -29,7 +29,7 @@ Note: This project is for learning purposes only and is not a replacement for pr
 3. Save the script as:
 
 ```
-virus_scanner_gui.py
+virus_scanner.py
 ```
 
 ## How to Run
@@ -37,7 +37,7 @@ virus_scanner_gui.py
 Open a terminal or command prompt in the project folder and run:
 
 ```
-python virus_scanner_gui.py
+python virus_scanner.py
 ```
 
 The application window will open.
@@ -54,7 +54,7 @@ The application window will open.
 ## Project Structure
 
 ```
-virus_scanner_gui.py   # Main GUI scanner application
+virus_scanner.py       # Main GUI scanner application
 README.md              # Project documentation
 ```
 
